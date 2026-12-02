@@ -1,0 +1,11 @@
+# Iraq satellite imagery, 2022–2023
+
+Each PNG in `satellite_images/` is a dated NASA GIBS MODIS corrected-reflectance true-color browse image. Aqua is requested first; for failed, duplicate or low-coverage Aqua dates the collector also requests Terra and records the satellite separately. The two platforms can observe at different times of day. The fixed extent is 37°–51° E and 27°–38° N (Iraq and neighboring terrain). The images measure 840 × 660 pixels in EPSG:4326. These rendered RGB values support visual plume detection; they are not quantitative aerosol or surface PM measurements.
+
+`imagery_manifest.jsonl` records the NASA request, checksum, quality flag, full-grid partial-mask path when available, and split. Training uses candidate 2022 development scenes with masks (eight original scenes plus the September desert example). The October 20 desert mask is diagnostic only. Eleven visually inspected 2023 dates and October 20 are separated in `reviewed_images.txt`; the remaining 2023 candidate dates are listed in `held_out_images.txt`. Previously inspected patches must not serve as a blind final test. Reserve whole storms when choosing evaluation dates, including adjacent days of the same event. Split before making crops or augmented images.
+
+The collector decodes every PNG, checks its dimensions, and flags repeated pixel arrays and scenes with less than 75% visible, nonblack pixels. This coverage heuristic cannot identify clouds or confirm dust. Even a candidate scene may contain cloud, haze, or missing swaths. Verify relevant regions before labeling. To reproduce the inventory, run `python collect_training_years.py` with Pillow installed; existing files are inspected and missing dates are requested.
+
+No complete dust segmentation masks are supplied. The existing May 16 practice points and illustrative red overlays are separate from the raw image inputs. For supervised detection, pair selected scenes with independently reviewed dust, clear-background and ignore masks. Leave ambiguous, cloud-obscured and missing pixels marked as unknown. For evaluation, include independent dusty events as well as clear and cloudy scenes.
+
+Source: [NASA Global Imagery Browse Services](https://nasa-gibs.github.io/gibs-api-docs/).

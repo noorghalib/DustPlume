@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+dashboard/cache/
+live_index.json
+*.part

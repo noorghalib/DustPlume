@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2022-05-05",
+    "image": "satellite_images/Iraq_Aqua_2022-05-05.png",
+    "mask": "labels_v1/masks/Iraq_Aqua_2022-05-05.png",
+    "split": "development",
+    "dust_pixels": 15343,
+    "background_pixels": 5167,
+    "ignore_pixels": 533890
+  },
+  {
+    "date": "2022-05-16",
+    "image": "satellite_images/Iraq_Aqua_2022-05-16.png",
+    "mask": "labels_v1/masks/Iraq_Aqua_2022-05-16.png",
+    "split": "development",
+    "dust_pixels": 23378,
+    "background_pixels": 14467,
+    "ignore_pixels": 516555
+  },
+  {
+    "date": "2022-05-23",
+    "image": "satellite_images/Iraq_Aqua_2022-05-23.png",
+    "mask": "labels_v1/masks/Iraq_Aqua_2022-05-23.png",
+    "split": "development",
+    "dust_pixels": 17328,
+    "background_pixels": 2016,
+    "ignore_pixels": 535056
+  },
+  {
+    "date": "2022-05-20",
+    "image": "satellite_images/Iraq_Aqua_2022-05-20.png",
+    "mask": "labels_v1/masks/Iraq_Aqua_2022-05-20.png",
+    "split": "development",
+    "dust_pixels": 0,
+    "background_pixels": 11032,
+    "ignore_pixels": 543368
+  },
+  {
+    "date": "2022-05-25",
+    "image": "satellite_images/Iraq_Aqua_2022-05-25.png",
+    "mask": "labels_v1/masks/Iraq_Aqua_2022-05-25.png",
+    "split": "development",
+    "dust_pixels": 0,
+    "background_pixels": 28183,
+    "ignore_pixels": 526217
+  },
+  {
+    "date": "2022-06-13",
+    "image": "satellite_images/Iraq_Aqua_2022-06-13.png",
+    "mask": "labels_v1/masks/Iraq_Aqua_2022-06-13.png",
+    "split": "development",
+    "dust_pixels": 4238,
+    "background_pixels": 17115,
+    "ignore_pixels": 533047
+  },
+  {
+    "date": "2022-07-03",
+    "image": "satellite_images/Iraq_Aqua_2022-07-03.png",
+    "mask": "labels_v1/masks/Iraq_Aqua_2022-07-03.png",
+    "split": "development",
+    "dust_pixels": 2331,
+    "background_pixels": 11197,
+    "ignore_pixels": 540872
+  },
+  {
+    "date": "2022-10-12",
+    "image": "satellite_images/Iraq_Aqua_2022-10-12.png",
+    "mask": "labels_v1/masks/Iraq_Aqua_2022-10-12.png",
+    "split": "development",
+    "dust_pixels": 0,
+    "background_pixels": 40988,
+    "ignore_pixels": 513412
+  }
+]
